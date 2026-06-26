@@ -1,0 +1,8 @@
+[project]
+name = "tx-receipt-parser"
+version = "0.1.0"
+description = "Parse transaction receipts and report gas usage and log counts."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "aleridnepr" }]
+license = { text = "MIT" }
