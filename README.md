@@ -18,9 +18,10 @@ python -m src.cli receipts.json --failed-only
 | `--json` | off | emit JSON instead of the table |
 | `--sort` | `input` | order rows by `input`, `gas` or `logs` |
 
-Exit codes: `0` on success, `2` when the file cannot be read or a receipt
-field cannot be interpreted. Diagnostics go to stderr and never mix with the
-report on stdout.
+Ordering is stable: rows with equal keys keep the order they had in the input
+document. Exit codes: `0` on success, `2` when the file cannot be read or a
+receipt field cannot be interpreted. Diagnostics go to stderr and never mix
+with the report on stdout.
 
 ## Accepted input
 
